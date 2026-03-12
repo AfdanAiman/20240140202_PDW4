@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>PowerFit Gym</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">PowerFit</div>
+
+<ul class="menu">
+<li><a href="#home">Home</a></li>
+<li><a href="#programs">Programs</a></li>
+<li><a href="#trainers">Trainers</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#bmi">BMI</a></li>
+<li><a href="#calories">Calories</a></li>
+</ul>
+
+<button onclick="toggleTheme()" class="theme-btn">
+🌙
+</button>
+
+</nav>
+
+<header class="hero" id="home">
+
+<div class="hero-text">
+<h1>PowerFit Gym</h1>
+<p>Train Hard. Stay Strong.</p>
+</div>
+
+</header>
+
+<section class="stats reveal">
+
+<div class="stat">
+<h2 class="counter" data-target="500">0</h2>
+<p>Members</p>
+</div>
+
+<div class="stat">
+<h2 class="counter" data-target="20">0</h2>
+<p>Trainers</p>
+</div>
+
+<div class="stat">
+<h2 class="counter" data-target="50">0</h2>
+<p>Equipment</p>
+</div>
+
+</section>
+
+<section class="container reveal" id="programs">
+
+<h2>Program Latihan</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1">
+<h3>Strength Training</h3>
+<p>Latihan kekuatan untuk meningkatkan massa otot.</p>
+<button onclick="strengthProgram()">Lihat Program</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a">
+<h3>Cardio Workout</h3>
+<p>Membakar kalori dan meningkatkan stamina.</p>
+<button onclick="cardioProgram()">Lihat Program</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+<h3>Personal Trainer</h3>
+<p>Pelatih profesional membantu mencapai target fitness.</p>
+<button onclick="trainerInfo()">Trainer</button>
+</div>
+
+</div>
+
+</section>
+
+<section class="trainers reveal" id="trainers">
+
+<h2>Our Trainers</h2>
+
+<div class="trainer-cards">
+
+<div class="trainer">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+<h3>Afdan</h3>
+<p>Strength Coach</p>
+</div>
+
+<div class="trainer">
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+<h3>Aiman</h3>
+<p>Cardio Specialist</p>
+</div>
+
+<div class="trainer">
+<img src="https://randomuser.me/api/portraits/men/75.jpg">
+<h3>Saputra</h3>
+<p>Personal Trainer</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="pricing reveal" id="pricing">
+
+<h2>Membership Plan</h2>
+
+<div class="pricing-cards">
+
+<div class="price-card">
+<h3>Basic</h3>
+<h2>$20</h2>
+<p>Gym Access</p>
+<p>1 Class / Week</p>
+<button onclick="joinGym()">Join</button>
+</div>
+
+<div class="price-card popular">
+<h3>Standard</h3>
+<h2>$35</h2>
+<p>Gym Access</p>
+<p>3 Classes / Week</p>
+<p>Trainer Guide</p>
+<button onclick="joinGym()">Join</button>
+</div>
+
+<div class="price-card">
+<h3>Premium</h3>
+<h2>$50</h2>
+<p>Unlimited Classes</p>
+<p>Personal Trainer</p>
+<p>Nutrition Guide</p>
+<button onclick="joinGym()">Join</button>
+</div>
+
+</div>
+
+</section>
+
+<section class="bmi reveal" id="bmi">
+
+<h2>BMI Calculator</h2>
+
+<div class="bmi-box">
+
+<input type="number" id="height" placeholder="Height (cm)">
+<input type="number" id="weight" placeholder="Weight (kg)">
+
+<button onclick="calculateBMI()">Calculate BMI</button>
+
+<h3 id="bmi-result"></h3>
+
+</div>
+
+</section>
+
+<section class="calories reveal" id="calories">
+
+<h2>Calories Burn Calculator</h2>
+
+<div class="calorie-box">
+
+<select id="activity">
+<option value="8">Running</option>
+<option value="6">Cycling</option>
+<option value="5">Weight Training</option>
+<option value="4">Yoga</option>
+</select>
+
+<input type="number" id="minutes" placeholder="Duration (minutes)">
+
+<button onclick="calculateCalories()">Calculate</button>
+
+<h3 id="calorie-result"></h3>
+
+</div>
+
+</section>
+
+<section class="schedule">
+
+<h2>Jadwal Hari Ini</h2>
+
+<ul>
+<li>Yoga : 07.00</li>
+<li>Cardio : 10.00</li>
+<li>Strength : 16.00</li>
+</ul>
+
+<div class="date">
+Tanggal Hari Ini:
+<p id="tanggal"></p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 PowerFit Gym</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
